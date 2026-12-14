@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#120406">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<title>THE HOLLOW: HUNTER - VR</title>
+<style>
+  html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:system-ui,sans-serif;color:#cfd8d0}
+  canvas{display:block}
+  #overlay{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.86);text-align:center}
+  .box{max-width:600px;padding:20px}
+  h1{letter-spacing:.35em;font-weight:300;color:#e23a2e;margin:0 0 6px;font-size:38px}
+  p{line-height:1.5;margin:8px 0;font-size:14px;color:#b4a8a8}
+  .k{color:#ff9a8a;font-family:monospace}
+  button{display:block;width:100%;margin:10px 0;padding:14px;background:#2a0d0d;border:2px solid #7a2a2a;color:#fff;font:bold 18px monospace;letter-spacing:.1em;cursor:pointer}
+  button:hover{background:#6a1410;border-color:#ff6a5a}
+  button small{display:block;font-weight:normal;font-size:12px;color:#a99;letter-spacing:0;margin-top:3px}
+</style>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
+</head>
+<body>
+<div id="overlay"><div class="box">
+  <h1>HUNTER</h1>
+  <p><b>You are the monster.</b> Humans are trying to restore power and escape.<br>Kill <b>4 of 6</b> before <b>3</b> get out.</p>
+  <p><b>VR (Quest):</b> press <i>Enter VR</i> (bottom of screen), then pick a map with the trigger.<br>
+  <span class="k">Arm locomotion</span> like Gorilla Tag: push off floors, walls and ceilings with your hands to run, climb and leap.<br>
+  Touch a human with a claw or your head to kill. <span class="k">A / B / X / Y</span> = Sense (see them through walls).<br>
+  Right stick = snap turn. Left stick click = switch to stick movement.</p>
+  <p><b>Desktop test:</b> <span class="k">WASD</span> move · mouse look · walk into humans · <span class="k">Q</span> sense · <span class="k">Enter</span> menu</p>
+  <button data-map="backrooms">THE BACKROOMS<small>endless yellow halls, humming lights</small></button>
+  <button data-map="hospital">ST. MERCY HOSPITAL<small>wards, beds, flickering lights</small></button>
+  <button data-map="lab">OMEGA SCIENCE LAB<small>glowing tanks, benches, cold light</small></button>
+</div></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
